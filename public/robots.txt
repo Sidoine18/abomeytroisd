@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abomeytroisd.vercel.app/sitemap.xml
